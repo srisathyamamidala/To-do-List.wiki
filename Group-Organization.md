@@ -3,5 +3,5 @@
 
 # Team Members:
 * Prasanna Arla
-* Sri Sathya Mamidala.
+* [Sri Sathya Mamidala](https://github.com/srisathyamamidala/To-do-List/wiki/sri-sathya-mamidala)
   
