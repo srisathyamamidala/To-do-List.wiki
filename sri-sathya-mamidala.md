@@ -1,0 +1,1 @@
+Hi, I am Sri Sathya Mamidala and I am working as a backend developer for this project. For the GDP-1 I worked on the same application Habit Reminder and I have used Java script, CSS ,HTML and the firebase the previous time. Now I want to use the different stack for the project in order to learn the new stacks and enhance my skills.
