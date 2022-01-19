@@ -1,0 +1,1 @@
+Hi, I am Prasanna Arla and I am pursuing Masters in Applied in Computer Science. I am working as frontend developer from GDP-1 for the project named Habit Reminder. For this project I have used Firebase, CSS, HTML  and JavaScript. But now in GDP-2 I am willing to choose another stack for the project to gain more knowledge on the various stacks.
