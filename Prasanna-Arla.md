@@ -1,8 +1,8 @@
-## Thursday, 20,2022:
+## Thursday, Jan20,2022:
  I have created the issues related to the milestone 2 and closed them with comments. And also I have worked on my personal wiki and updated it up to date.
 
 
-## Monday,17,2022: 
+## Monday,Jan17,2022: 
 On this day me and my another team member have created a group repo for the application To-do-List. And I have edited the README.md file , in this I have added the introduction for the project. And after this I have also created a personal wiki page named as Prasanna Arla, in this I have added my profile and work I have done in GDP 1 and mentioned that I am interested in learning new stacks.
 
 
