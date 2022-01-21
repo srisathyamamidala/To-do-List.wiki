@@ -7,7 +7,7 @@ I have created the issue for the Milestone2 and closed the issue. I have also up
 
 # Monday,January 17th,2022
 
-On Monday, we have created the group repository named big-data-dev and created the README.md file and added the project description and the team members to the readme file. Then created the .gitignore file and added two items to it. My team mate worked on the wiki page and I have created my personal wiki page named Sri Sathya Mamidala and added about me.
+On Monday, I have created the group repository named big-data-dev and created the README.md file and added the project description and the team members to the readme file. Then created the .gitignore file and added two items to it. My team mate worked on the wiki page and I have created my personal wiki page named Sri Sathya Mamidala and added about me.
 
 -----
 
