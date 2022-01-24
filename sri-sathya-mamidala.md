@@ -1,5 +1,6 @@
 
-
+# Friday, January 21st,2022
+I have completed the rough UI sketches of my project.
 # Thursday,January 20th,2022
 I have created the issue for the Milestone2 and closed the issue. I have also updated my personal wiki page.
 
