@@ -1,4 +1,7 @@
 
+# Monday, January 24th,2022
+Created the proposal repo and added the budget, backend language, backend free app host and data host and added the proposal link to this repo.
+
 # Friday, January 21st,2022
 I have completed the rough UI sketches of my project.
 # Thursday,January 20th,2022
