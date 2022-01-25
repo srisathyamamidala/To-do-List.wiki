@@ -1,3 +1,7 @@
+
+
+## Monday, Jan 24th, 2022
+I have deleted the UI rough sketch which was uploaded in this repo(To-do-List) and created the repo named GDP2 Proposal there I have uploaded the UI rough sketch in that repo and added that proposal link in this repo (To-do-List).
 ## Friday, Jan21st, 2022:
 I have closed the completed milestones, and closed the issues which are done. And also I have started working on the frontend code .
 
