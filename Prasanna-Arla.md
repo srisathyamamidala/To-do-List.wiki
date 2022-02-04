@@ -1,3 +1,6 @@
+## Friday, Jan 28th, 2022
+I have worked on improving the styles for the frontend page to make the app look effective.
+
 ## Wednesday , Jan 26th, 2022
 I have worked for the frontend , like installing the required software platforms for the app.
 
