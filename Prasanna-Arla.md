@@ -1,4 +1,5 @@
-
+## Wednesday , Jan 26th, 2022
+I have worked for the backend , like installing the required software platforms for the app.
 
 ## Monday, Jan 24th, 2022
 I have deleted the UI rough sketch which was uploaded in this repo(To-do-List) and created the repo named GDP2 Proposal there I have uploaded the UI rough sketch in that repo and added that proposal link in this repo (To-do-List).
