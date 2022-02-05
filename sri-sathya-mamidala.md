@@ -1,3 +1,17 @@
+# Friday, February 4th, 2022
+Created a new repo for the documentation site and cloned it and edited the page using the HTML and CSS.
+
+# wednesday, February 2nd, 2022
+Completed the peer review for the auth0 test drive.
+
+# Monday, January 30th,2022
+Working on the auth0 repo by signing using the github after the app is deployed.
+
+# Friday, January 27th,2022
+I have logged in to the auth0 and deployed it to the heroku and the app is working well.
+
+# Wednesday, January 26th,2022
+I have created a repo for the auth0 and working on it
 
 # Monday, January 24th,2022
 Created the proposal repo and added the budget, backend language, backend free app host and data host and added the proposal link to this repo.
