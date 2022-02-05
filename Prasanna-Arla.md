@@ -1,3 +1,6 @@
+## Friday, Feb 4th, 2022
+Worked on css for the new repo named to-do-list-doc and also worked together with my teammate on the application (both backend and frontend).
+
 ## Friday, Jan 28th, 2022
 I have worked on improving the styles for the frontend page to make the app look effective.
 
