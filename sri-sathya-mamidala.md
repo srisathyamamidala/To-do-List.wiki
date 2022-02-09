@@ -1,3 +1,6 @@
+# Monday, February 7th, 2022
+Added the documentation site and repo links to this repo and working on the project.
+
 # Friday, February 4th, 2022
 Created a new repo for the documentation site and cloned it and edited the page using the HTML and CSS.
 
