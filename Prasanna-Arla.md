@@ -1,3 +1,6 @@
+## Monday, Feb 7th, 2020
+I have faced some of software issues in between  the developing code , so I have uninstalled and installed the software again.
+
 ## Friday, Feb 4th, 2022
 Worked on css for the new repo named to-do-list-doc and also worked together with my teammate on the application (both backend and frontend).
 
