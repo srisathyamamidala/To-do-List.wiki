@@ -1,5 +1,5 @@
 # Wednesday, February 9th, 2022
-Created the new api for the swagger and trying to edit in the swagger editor.
+Created the repo for the swagger by taking the template and created new api for the swagger and trying to edit in the swagger editor.
 # Monday, February 7th, 2022
 Added the documentation site and repo links to this repo and working on the project.
 
