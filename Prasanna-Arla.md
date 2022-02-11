@@ -1,3 +1,6 @@
+## Thursday, Feb 10th, 2022
+I have worked along with my teammate on swagger and swagger.yaml file. And also worked on test coverage using sonar cloud for python.
+
 ## Wednesday, Feb 9th, 2022
 I have worked on installing the PostgreSQL for connecting the database, but it was not working properly and still figuring it out by using some resources through google.
 
