@@ -1,3 +1,6 @@
+# Thursday, February 10th, 2022
+Edited in the swagger editor and pushed the swagger.yaml file to the repo and done the test coverage for python using the sonar cloud and pushed to the repo
+
 # Wednesday, February 9th, 2022
 Created the repo for the swagger by taking the template and created new api for the swagger and trying to edit in the swagger editor.
 # Monday, February 7th, 2022
