@@ -1,4 +1,7 @@
-## Monday, Feb 7th, 2020
+## Wednesday, Feb 9th, 2022
+I have worked on installing the PostgreSQL, but it was not working properly and still figuring it out by using some resources through google.
+
+## Monday, Feb 7th, 2022
 I have faced some of software issues in between  the developing code , so I have uninstalled and installed the software again.
 
 ## Friday, Feb 4th, 2022
