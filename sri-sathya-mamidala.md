@@ -1,3 +1,10 @@
+# Monday, February 14th,2022
+Deployed the app using heroku.
+
+
+# Friday, Februry 11th, 2022
+Added the project file to the repo and trying to deploy the app to heroku.
+
 # Thursday, February 10th, 2022
 Edited in the swagger editor and pushed the swagger.yaml file to the repo and done the test coverage for python using the sonar cloud and pushed to the repo
 
