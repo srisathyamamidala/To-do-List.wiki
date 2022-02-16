@@ -1,3 +1,6 @@
+# Tuesday, February 15th,2022
+Authorization is done using the auth0 for the application after being deployed.
+
 # Monday, February 14th,2022
 Deployed the app using heroku.
 
