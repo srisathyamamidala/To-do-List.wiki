@@ -1,3 +1,12 @@
+
+## Tuesday, Feb 15th, 2022
+I have worked along with my teammate on deploying and authorization.
+## Monday, Feb 14th, 2022
+I have worked on  the Todo app code and also added that file the repo.
+
+## Friday, Feb 11th, 2022
+I have worked the frontend code in visual studio, to get the application work.
+
 ## Thursday, Feb 10th, 2022
 I have worked along with my teammate on swagger and swagger.yaml file. And also worked on test coverage using sonar cloud for python.
 
