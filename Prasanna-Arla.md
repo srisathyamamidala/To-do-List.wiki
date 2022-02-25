@@ -1,4 +1,8 @@
+## Wednesday, Feb 23rd, 2022
+I have worked on test coverage.
 
+## Monday, Feb 21st, 2022
+I have worked on sonar cloud.
 ## Tuesday, Feb 15th, 2022
 I have worked along with my teammate on deploying and authorization.
 ## Monday, Feb 14th, 2022
