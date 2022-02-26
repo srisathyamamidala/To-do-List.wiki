@@ -1,6 +1,14 @@
+# Friday, February 26th, 2022
+Working on the unit testing of the project and the documentation.
+# wednesday, February 24th,2022
+Trying to develop the front end of the application to make it look better and connected the database using the postgresql
+
+# Monday, February 21st,2022
+Added the codacy badge to the application.
+# Sunday, February 20th,2022
+Done with the code coverage using the codacy and snyk for the application and solved the issues.
 # Friday, February 18th,2022
 Added the yaml file to the workflow and done with the sonar cloud 
-
 
 # Wednesday, February 16th,2022
 Working on the code coverage and the test coverage for the application
