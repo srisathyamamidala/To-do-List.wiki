@@ -1,3 +1,11 @@
+# Friday, February 18th,2022
+Added the yaml file to the workflow and done with the sonar cloud 
+
+
+# Wednesday, February 16th,2022
+Working on the code coverage and the test coverage for the application
+
+
 # Tuesday, February 15th,2022
 Authorization is done using the auth0 for the application after being deployed.
 
