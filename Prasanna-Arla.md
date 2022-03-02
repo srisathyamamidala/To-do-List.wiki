@@ -1,5 +1,9 @@
+## Tuesday, March 1st, 2022
+Working on the front end part along with my teammate to improve the styling.
 
-## Saturday, Feb 26th, 2022
+## Monday, Feb 28th, 2022
+I have been working on footer and functionality.
+## Saturday, Feb 25th, 2022
 worked on the project documentation.
 ## Wednesday, Feb 23rd, 2022
 I have worked on test coverage.
