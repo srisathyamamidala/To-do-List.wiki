@@ -1,6 +1,12 @@
-# Friday, February 26th, 2022
+# Tuesday, March 1st, 2022
+Trying to develop the front end by adding the footer and styling it.
+
+# Monday, February 28th, 2022
+Working on the functionality of the application.
+
+# Friday, February 25th, 2022
 Working on the unit testing of the project and the documentation.
-# wednesday, February 24th,2022
+# wednesday, February 23rd,2022
 Trying to develop the front end of the application to make it look better and connected the database using the postgresql
 
 # Monday, February 21st,2022
