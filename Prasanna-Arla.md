@@ -1,3 +1,6 @@
+## Friday, March 4th. 2022
+Worked on the authentication.
+
 ## Tuesday, March 1st, 2022
 Working on the front end part along with my teammate to improve the styling.
 
