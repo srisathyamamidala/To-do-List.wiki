@@ -1,3 +1,10 @@
+#Monday, March 13th, 2022
+solving the issues with the authentication and trying to do the swagger.
+
+
+# thursday, March 4th, 2022
+Working on the authentication of the application to login through the github
+
 # Tuesday, March 1st, 2022
 Trying to develop the front end by adding the footer and styling it.
 
