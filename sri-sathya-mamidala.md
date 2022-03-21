@@ -1,3 +1,12 @@
+# Sunday, March 20th, 2022
+Added the image to the frontend page and deployed the app to heroku by connecting the database.
+
+# Friday, March 17th, 2022
+Changed the database from PostgreSQL to sqlite.
+
+# Wednesday, March 15th, 2022
+Working on the deployment of PostgreSQL to heroku.
+
 # Monday, March 13th, 2022
 solving the issues with the authentication and trying to do the swagger.
 
