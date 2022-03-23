@@ -1,4 +1,8 @@
+## sunday, ,march 20th,2022
+worked on the frontend along with my teammate and we have added the image.
 
+## Friday March 18th, 2022
+worked on data along with my teammate.
 ## Monday, March 14th, 2022
 I have been working on the sonar cloud .
 
