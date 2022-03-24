@@ -1,4 +1,6 @@
-## sunday, ,march 20th,2022
+## Wednesday, march 23rd ,2022
+worked on footer.
+## Sunday, ,march 20th,2022
 worked on the frontend along with my teammate and we have added the image.
 
 ## Friday March 18th, 2022
