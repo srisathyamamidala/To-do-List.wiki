@@ -1,5 +1,7 @@
+## Friday, march 25th, 2022
+I have added the link for issues, wiki, codacy in footer
 ## Wednesday, march 23rd ,2022
-worked on footer.
+worked on footer to get in a format.
 ## Sunday, ,march 20th,2022
 worked on the frontend along with my teammate and we have added the image.
 
