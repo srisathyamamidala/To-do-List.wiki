@@ -1,3 +1,11 @@
+# Friday, March 25th, 2022
+Worked on the unit testing of the application and wrote two unit test cases.
+# Wednesday, March 23rd, 2022
+Worked on the authentication of the app and now the application is going to login through the github
+
+# Monday, March 21st, 2022
+Edited the readme of the repo with all the links
+
 # Sunday, March 20th, 2022
 Added the image to the frontend page and deployed the app to heroku by connecting the database.
 
