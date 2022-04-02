@@ -1,3 +1,9 @@
+## Friday, April 1st,2022
+worked on  the unit testing issue and worked on the README.md, added the unit test report, image, code, synk report.
+## Wednesday ,march 30th, 2022
+Worked on footer and functionality of app.
+## Monday, march 28th,2022
+Worked on authentication and also close the issue.
 ## Friday, march 25th, 2022
 I have added the link for issues, wiki, codacy in footer
 ## Wednesday, march 23rd ,2022
