@@ -1,1 +1,3 @@
-Welcome to the To-do-List wiki!
+# GROUP ORGANIZATION
+
+## Welcome to the To-do-list wiki
