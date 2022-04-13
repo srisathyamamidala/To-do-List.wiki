@@ -35,13 +35,29 @@ Trying to develop the front end of the application to make it look better and co
 
 # Monday, February 21st,2022
 Added the codacy badge to the application.
+
+<img src="
+https://user-images.githubusercontent.com/77813332/163098921-c70e1ea5-b629-4ced-a66a-95ef35fa38b7.png
+" width="700" height="480">
+
+
 # Sunday, February 20th,2022
 Done with the code coverage using the codacy and snyk for the application and solved the issues.
 # Friday, February 18th,2022
 Added the yaml file to the workflow and done with the sonar cloud 
 
+<img src="
+https://user-images.githubusercontent.com/77813332/163098648-0245ea13-bd4d-4836-b473-ff8eb509b3e2.png
+" width="700" height="480">
+
+
 # Wednesday, February 16th,2022
 Working on the code coverage and the test coverage for the application
+
+<img src="
+https://user-images.githubusercontent.com/77813332/163098447-5dc70f19-1502-4476-acb5-e2c4670a4feb.png
+" width="700" height="480">
+
 
 
 # Tuesday, February 15th,2022
@@ -49,6 +65,10 @@ Authorization is done using the auth0 for the application after being deployed.
 
 # Monday, February 14th,2022
 Deployed the app using heroku.
+
+<img src="
+https://user-images.githubusercontent.com/77813332/163098808-e25eed76-0423-458f-a095-74e9ada2029e.png
+" width="700" height="480">
 
 
 # Friday, Februry 11th, 2022
