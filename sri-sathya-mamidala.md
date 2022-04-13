@@ -1,3 +1,15 @@
+# Wednesday April 6th, 2022
+prepared the ppt for the presenting the application
+
+# Monday April 4th, 2022
+Super user was generated for the documentation and tried using sphinx but didn't workout
+
+# Wednesday, Match 30th,2022
+Trying to do the documentation for the project.
+
+# Monday, March 28th, 2022
+Changed the database from postgresSQL to SQLite
+
 # Friday, March 25th, 2022
 Worked on the unit testing of the application and wrote two unit test cases.
 # Wednesday, March 23rd, 2022
