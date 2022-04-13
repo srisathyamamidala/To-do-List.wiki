@@ -1,3 +1,10 @@
+## Friday, April 8th, 2022
+Worked on presentation . 
+## Wednesday, April 6th, 2022
+Tried solving the issues faced in the documentation with the help other teams also but also could not do it.
+## Monday, April 4th,2022
+Worked on documentation ,but at the initial stage we were not able to succeed. 
+
 ## Friday, April 1st,2022
 worked on  the unit testing issue and worked on the README.md, added the unit test report, image, code, synk report.
 ## Wednesday ,march 30th, 2022
