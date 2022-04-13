@@ -54,6 +54,22 @@ https://user-images.githubusercontent.com/77813332/163097163-57100496-7ef7-434b-
 https://user-images.githubusercontent.com/77813332/163097395-d994c358-adbe-41ec-8f50-fe9d09113f00.png
 " width="700" height="480">
 
+### After adding task:
+
+<img src="
+https://user-images.githubusercontent.com/77813332/163097657-f90245eb-212b-4378-b1b9-6c19ac8f3dad.png
+" width="700" height="480">
+
+### Pending tasks:
+
+<img src="
+https://user-images.githubusercontent.com/77813332/163097785-2739f971-1c51-4b25-a107-da70c93431b7.png
+" width="700" height="480">
+
+
+
+
+
 
 
 
